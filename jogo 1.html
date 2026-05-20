@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Renascimento Europeu</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+            color: #2c3e50;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 24px;
+            text-align: center;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 15px;
+            max-width: 900px;
+            width: 100%;
+            margin-bottom: 30px;
+        }
+
+        .caa-button {
+            background-color: #ffffff;
+            border-radius: 12px;
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            aspect-ratio: 1 / 1;
+        }
+
+        .caa-button:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 12px rgba(0,0,0,0.1);
+        }
+
+        .caa-button:active {
+            transform: translateY(-1px);
+        }
+
+        .caa-button img {
+            width: 75%;
+            height: auto;
+            object-fit: contain;
+            margin-bottom: 8px;
+        }
+
+        .caa-button span {
+            font-size: 13px;
+            font-weight: bold;
+            text-align: center;
+            color: #2c3e50;
+            word-wrap: break-word;
+            width: 100%;
+        }
+
+        /* Cores de borda alternadas para estímulo visual e categorização */
+        .b-blue { border: 4px solid #3498db; }
+        .b-green { border: 4px solid #2ecc71; }
+        .b-yellow { border: 4px solid #f1c40f; }
+        .b-purple { border: 4px solid #9b59b6; }
+        .b-orange { border: 4px solid #e67e22; }
+        .b-red { border: 4px solid #e74c3c; }
+
+        .nav-container {
+            width: 100%;
+            max-width: 900px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .index-link {
+            display: inline-block;
+            background-color: #34495e;
+            color: white;
+            text-decoration: none;
+            padding: 12px 30px;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: background-color 0.2s;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .index-link:hover {
+            background-color: #2c3e50;
+        }
+
+        @media (max-width: 768px) {
+            .grid-container {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 10px;
+            }
+            .caa-button span {
+                font-size: 11px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .grid-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Painel de Comunicação Alternativa (CAA) - Renascimento</h1>
+
+    <div class="grid-container">
+        <!-- Linha 1 -->
+        <button class="caa-button b-blue" onclick="speak('Coluna Clássica')">
+            <img src="img (1).png" alt="Coluna Clássica">
+            <span>Coluna Clássica</span>
+        </button>
+        <button class="caa-button b-green" onclick="speak('Pintor')">
+            <img src="img (2).png" alt="Pintor">
+            <span>Pintor</span>
+        </button>
+        <button class="caa-button b-yellow" onclick="speak('Prensa de Impressão')">
+            <img src="img (3).png" alt="Prensa de Impressão">
+            <span>Prensa de Impressão</span>
+        </button>
+        <button class="caa-button b-purple" onclick="speak('Rosa dos Ventos')">
+            <img src="img (4).png" alt="Rosa dos Ventos">
+            <span>Rosa dos Ventos</span>
+        </button>
+        <button class="caa-button b-orange" onclick="speak('Escultor')">
+            <img src="img (5).png" alt="Escultor">
+            <span>Escultor</span>
+        </button>
+
+        <!-- Linha 2 -->
+        <button class="caa-button b-orange" onclick="speak('Nobre Renascentista')">
+            <img src="img (6).png" alt="Nobre Renascentista">
+            <span>Nobre</span>
+        </button>
+        <button class="caa-button b-purple" onclick="speak('Astrolábio')">
+            <img src="img (7).png" alt="Astrolábio">
+            <span>Astrolábio</span>
+        </button>
+        <button class="caa-button b-red" onclick="speak('Alaúde')">
+            <img src="img (8).png" alt="Alaúde">
+            <span>Alaúde</span>
+        </button>
+        <button class="caa-button b-blue" onclick="speak('Catedral de Florença')">
+            <img src="img (9).png" alt="Catedral de Florença">
+            <span>Catedral</span>
+        </button>
+        <button class="caa-button b-orange" onclick="speak('Escritor')">
+            <img src="img (10).png" alt="Escritor">
+            <span>Escritor</span>
+        </button>
+
+        <!-- Linha 3 -->
+        <button class="caa-button b-yellow" onclick="speak('Homem Vitruviano')">
+            <img src="img (11).png" alt="Homem Vitruviano">
+            <span>Homem Vitruviano</span>
+        </button>
+        <button class="caa-button b-blue" onclick="speak('O Nascimento de Vênus')">
+            <img src="img (12).png" alt="O Nascimento de Vênus">
+            <span>Nascimento de Vênus</span>
+        </button>
+        <button class="caa-button b-yellow" onclick="speak('Manuscrito com Pena')">
+            <img src="img (13).png" alt="Manuscrito com Pena">
+            <span>Manuscrito</span>
+        </button>
+        <button class="caa-button b-green" onclick="speak('Caravela')">
+            <img src="img (14).png" alt="Caravela">
+            <span>Caravela</span>
+        </button>
+        <button class="caa-button b-blue" onclick="speak('A Criação de Adão')">
+            <img src="img (15).png" alt="A Criação de Adão">
+            <span>Criação de Adão</span>
+        </button>
+
+        <!-- Linha 4 -->
+        <button class="caa-button b-blue" onclick="speak('Sistema Heliocêntrico')">
+            <img src="img (16).png" alt="Sistema Heliocêntrico">
+            <span>Heliocentrismo</span>
+        </button>
+        <button class="caa-button b-red" onclick="speak('Microscópio')">
+            <img src="img (17).png" alt="Microscópio">
+            <span>Microscópio</span>
+        </button>
+        <button class="caa-button b-green" onclick="speak('Livro Aberto')">
+            <img src="img (18).png" alt="Livro Aberto">
+            <span>Livro</span>
+        </button>
+        <button class="caa-button b-red" onclick="speak('Poeta com Coroa de Louros')">
+            <img src="img (19).png" alt="Poeta com Coroa de Louros">
+            <span>Poeta</span>
+        </button>
+        <button class="caa-button b-blue" onclick="speak('Astrônomo com Telescópio')">
+            <img src="img (20).png" alt="Astrônomo com Telescópio">
+            <span>Astrônomo</span>
+        </button>
+
+        <!-- Linha 5 -->
+        <button class="caa-button b-orange" onclick="speak('Tear Mecânico')">
+            <img src="img (21).png" alt="Tear Mecânico">
+            <span>Tear</span>
+        </button>
+        <button class="caa-button b-green" onclick="speak('Dama Renascentista')">
+            <img src="img (22).png" alt="Dama Renascentista">
+            <span>Dama</span>
+        </button>
+        <button class="caa-button b-yellow" onclick="speak('Anatomia Humana')">
+            <img src="img (23).png" alt="Anatomia Humana">
+            <span>Anatomia</span>
+        </button>
+        <button class="caa-button b-blue" onclick="speak('Cidade de Florença')">
+            <img src="img (24).png" alt="Cidade de Florença">
+            <span>Cidade</span>
+        </button>
+        <button class="caa-button b-orange" onclick="speak('Ateliê de Pintura')">
+            <img src="img (25).png" alt="Ateliê de Pintura">
+            <span>Ateliê</span>
+        </button>
+    </div>
+
+    <div class="nav-container">
+        <a href="index.html" class="index-link">Ir para a Página Inicial (Index)</a>
+    </div>
+
+    <script>
+        function speak(text) {
+            // Verifica se a API de síntese de voz está disponível
+            if ('speechSynthesis' in window) {
+                // Cancela qualquer fala que esteja ocorrendo no momento
+                window.speechSynthesis.cancel();
+                
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.lang = 'pt-BR'; // Define o idioma para português do Brasil
+                utterance.rate = 1.0;     // Velocidade da fala
+                utterance.pitch = 1.0;    // Tom da fala
+                
+                window.speechSynthesis.speak(utterance);
+            } else {
+                alert("Desculpe, seu navegador não suporta a síntese de voz.");
+            }
+        }
+    </script>
+
+</body>
+</html>
